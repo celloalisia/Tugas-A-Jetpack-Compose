@@ -1,12 +1,12 @@
 package com.alisia.perpustakaanmini
 
-import com.alisia.perpustakaanmini.ui.ReviewComposeScreen
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
+import com.alisia.perpustakaanmini.ui.StateDemoScreen
 
 
 class MainActivity : ComponentActivity() {
@@ -14,7 +14,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         setContent {
             MaterialTheme {
-                ReviewComposeScreen()
+                StateDemoScreen()
             }
         }
     }
@@ -23,7 +23,5 @@ class MainActivity : ComponentActivity() {
 @Preview(showBackground = true)
 @Composable
 fun PreviewApp() {
-    MaterialTheme {
-        ReviewComposeScreen()
-    }
+    MaterialTheme { StateDemoScreen() }
 }
